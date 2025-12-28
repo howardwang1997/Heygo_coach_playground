@@ -205,3 +205,26 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# ===================
+# AI Ski Coach Playground
+# ===================
+
+# API keys and secrets (already covered by .env above)
+.env.local
+*.key
+credentials*.json
+
+# SQLite database files
+*.db
+*.db-journal
+ski_coach_playground.db
+
+# Exported session files
+exports/
+*.zip
+
+# Run outputs and logs
+outputs/
+logs/
+run_logs/
